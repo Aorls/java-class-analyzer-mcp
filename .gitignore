@@ -1,0 +1,7 @@
+node_modules/
+class-index.json
+config.json
+temp/
+*.log
+cfr.jar
+

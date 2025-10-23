@@ -1,0 +1,18 @@
+# 发布到npm时忽略的文件
+
+# 运行时生成的文件
+class-index.json
+config.json
+temp/
+*.log
+
+# CFR (用户自行下载)
+cfr.jar
+
+# Git
+.git
+.gitignore
+
+# 开发文件
+node_modules/
+

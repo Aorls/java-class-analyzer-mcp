@@ -1,0 +1,23 @@
+{
+  "maven": {
+    "repository": "${HOME}/.m2/repository"
+  },
+  "groupIdMappings": [
+    { "groupId": "com/ql", "prefix": "com.ql." },
+    { "groupId": "com/qinglusaas", "prefix": "com.qinglusaas." },
+    { "groupId": "io/quarkus", "prefix": "io.quarkus." },
+    { "groupId": "io/quarkiverse", "prefix": "io.quarkiverse." },
+    { "groupId": "org/apache/commons", "prefix": "org.apache.commons." },
+    { "groupId": "org/springframework", "prefix": "org.springframework." }
+  ],
+  "cfr": {
+    "jarPath": "cfr.jar",
+    "enabled": true
+  },
+  "decompile": {
+    "enableSourcesJar": true,
+    "enableCFR": true,
+    "enableJavap": true
+  }
+}
+

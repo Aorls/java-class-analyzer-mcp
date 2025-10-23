@@ -1,0 +1,49 @@
+{
+  "name": "java-class-analyzer-mcp",
+  "version": "1.0.0",
+  "description": "Universal MCP server for analyzing Java classes from Maven dependencies with full JavaDoc support",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "java-class-analyzer-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "java",
+    "maven",
+    "decompiler",
+    "javadoc",
+    "class-analyzer",
+    "cursor",
+    "ai-tools",
+    "developer-tools"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/java-class-analyzer-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/java-class-analyzer-mcp/issues"
+  },
+  "homepage": "https://github.com/yourusername/java-class-analyzer-mcp#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "adm-zip": "^0.5.10"
+  },
+  "files": [
+    "index.js",
+    "download-cfr.js",
+    "config.example.json",
+    "README.md",
+    "LICENSE"
+  ]
+}
+
